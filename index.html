@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praneet Singh | Personal Portfolio</title>
+    <meta name="description" content="Portfolio of Praneet Singh - B.Tech Student & Aspiring Software Developer showcasing skills, projects, and contact info.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="underline-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="var(--accent-1)" />
+      <stop offset="100%" stop-color="var(--accent-2)" />
+    </linearGradient>
+  </defs>
+</svg>
+<canvas id="particles-canvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none;"></canvas>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span>Praneet</span>.dev
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="welcome-tag">Welcome to my portfolio</span>
+                    <h1 class="hero-name">
+                      Hi, I'm <span class="highlight">Praneet Singh</span>
+                      <svg class="name-underline" viewBox="0 0 320 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                        <path class="name-underline-path" d="M4 12 C 60 4, 120 16, 180 8 C 230 2, 280 14, 316 6" />
+                      </svg>
+                    </h1>
+                    <h2 class="hero-title">B.Tech Student & Aspiring Software Developer</h2>
+                    <p class="hero-subtitle">Passionate about building efficient web solutions, competitive programming, and engineering intelligent chatbot systems.</p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#projects" class="btn btn-secondary">View Work <i class="fa-solid fa-code"></i></a>
+                        <!-- Resume button using mockup download trigger -->
+                        <a href="assets/resume.pdf" download="Praneet_Singh_Resume.pdf" class="btn btn-outline" id="download-resume">
+                          <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                      <a href="https://github.com/Praneet55" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                      <a href="https://www.linkedin.com/in/praneet-singh-570902375" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                      <a href="https://www.instagram.com/praneet4055/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                      <a href="mailto:praneet4055@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="hero-avatar-wrap" style="position: relative;">
+                      <div class="hero-avatar">
+                        <div class="avatar-placeholder">
+                          <img src="assets/profile.png" alt="Praneet Singh" />
+                        </div>
+                      </div>
+                      <div class="hover-hint" id="hover-hint">
+                        <i class="fa-solid fa-hand-pointer"></i>
+                        <span>Hover me</span>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2>Get to know me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-bio">
+                            "Curious and hardworking B.Tech student seeking opportunities to apply academic knowledge to real-world challenges while developing technical and professional expertise."
+                        </p>
+                        <p class="about-details">
+                            As a second-year B.Tech student, I focus on building a robust computer science foundation. I spend my time solving complex problems through Competitive Programming, building modern web applications, and experimenting with AI and chat interfaces. I value writing clean, maintainable code and am always eager to learn new paradigms.
+                        </p>
+                        <div class="quick-facts">
+                            <div class="fact-card">
+                                <i class="fa-solid fa-code-branch"></i>
+                                <h3>Focus Areas</h3>
+                                <p>C++, OOP, Frontend</p>
+                            </div>
+                            <div class="fact-card">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <h3>Education Level</h3>
+                                <p>Second Year B.Tech</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Academic Path</span>
+                    <h2>Education</h2>
+                </div>
+                <div class="education-timeline">
+                    <!-- Timeline Item: Year 2 -->
+                    <div class="timeline-item current">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <span class="timeline-date">Currently</span>
+                            <h3>Second Year</h3>
+                            <h4>Bachelor of Technology (B.Tech)</h4>
+                            <p>Deepening knowledge in data structures, algorithms, object-oriented methodologies, and software architecture. Expanding capabilities in practical development environments.</p>
+                            <span class="badge">In Progress</span>
+                        </div>
+                    </div>
+                    <!-- Timeline Item: Year 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <span class="timeline-date">Completed</span>
+                            <h3>First Year</h3>
+                            <h4>Bachelor of Technology (B.Tech)</h4>
+                            <p>Built fundamentals in general engineering sciences, computational thinking, basic computer programming, mathematics, and team collaborations.</p>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">My Capabilities</span>
+                    <h2>Skills & Technologies</h2>
+                </div>
+                <div class="skills-tabs">
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-solid fa-code-branch"></i></div>
+                    <span class="skill-tab-label">Competitive Programming</span>
+                    <div class="skill-popup">
+                      <h4>Competitive Programming</h4>
+                      <p>Solving algorithmic problems efficiently on platforms like Codeforces and CodeChef.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-solid fa-c"></i></div>
+                    <span class="skill-tab-label">C++ Programming</span>
+                    <div class="skill-popup">
+                      <h4>C++ Programming</h4>
+                      <p>Solid core foundation in systems programming and data structures utilizing C++.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <span class="skill-tab-label">OOP Principles</span>
+                    <div class="skill-popup">
+                      <h4>OOP Principles</h4>
+                      <p>Strong understanding of class modeling, inheritance, polymorphism, and encapsulation.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="78"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-brands fa-html5"></i></div>
+                    <span class="skill-tab-label">HTML &amp; CSS</span>
+                    <div class="skill-popup">
+                      <h4>HTML &amp; CSS</h4>
+                      <p>Crafting modern layouts using semantic tags, responsive flexbox/grid, and fluid typography.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-brands fa-js"></i></div>
+                    <span class="skill-tab-label">JavaScript</span>
+                    <div class="skill-popup">
+                      <h4>JavaScript</h4>
+                      <p>Implementing client-side logic, interactivity, and custom animations.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="60"></div></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-tab">
+                    <div class="skill-tab-icon"><i class="fa-solid fa-robot"></i></div>
+                    <span class="skill-tab-label">AI Chatbots</span>
+                    <div class="skill-popup">
+                      <h4>AI Chatbots</h4>
+                      <p>Designing interfaces, crafting system prompts, and handling user conversational states.</p>
+                      <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div>
+                    </div>
+                  </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">My Showcase</span>
+                    <h2>Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: AI Chatbot (Emphasized) -->
+                    <div class="project-card card featured">
+                        <div class="tilt-glare"></div>
+                        <div class="project-tag">Featured Project</div>
+                        <div class="project-content">
+                            <div class="project-icon-top"><i class="fa-solid fa-robot"></i></div>
+                            <h3>AI Chatbot Project</h3>
+                            <p>An intelligent web-based chatbot featuring dynamic prompt engineering, interactive user interfaces, and custom responses tailored to user queries.</p>
+                            <div class="tech-stack">
+                                <span>JavaScript</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>AI Prompting</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Personal Portfolio -->
+                    <div class="project-card card">
+                        <div class="tilt-glare"></div>
+                        <div class="project-content">
+                            <div class="project-icon-top"><i class="fa-solid fa-user-tie"></i></div>
+                            <h3>Personal Portfolio Website</h3>
+                            <p>My custom portfolio designed to showcase education, skills, projects, and connect with peers and potential employers.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Web Development Projects -->
+                    <div class="project-card card">
+                        <div class="tilt-glare"></div>
+                        <div class="project-content">
+                            <div class="project-icon-top"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3>Web Dev Frontend Projects</h3>
+                            <p>A collection of responsive, micro-interaction components, landing pages, and layouts built while mastering CSS and ES6 Javascript.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Student Profile Website -->
+                    <div class="project-card card">
+                        <div class="tilt-glare"></div>
+                        <div class="project-content">
+                            <div class="project-icon-top"><i class="fa-solid fa-id-card"></i></div>
+                            <h3>Student Profile Website</h3>
+                            <p>A professional web hub highlighting student life, credentials, achievements, academic timeline, and contact information.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>GitHub Pages</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2>Contact Me</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's collaborate on code!</h3>
+                        <p>Feel free to reach out to me for projects, internships, or just to chat about algorithms, Competitive Programming, or Frontend Development.</p>
+                        
+                        <div class="info-details">
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h4>Email Me</h4>
+                                    <a href="mailto:praneet4055@gmail.com">praneet4055@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <span>India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <h4>Find me on:</h4>
+                            <div class="social-links">
+                              <a href="https://github.com/Praneet55" target="_blank" class="social-btn glass" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                              </a>
+                              <a href="https://www.linkedin.com/in/praneet-singh-570902375" target="_blank" class="social-btn glass" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin"></i>
+                              </a>
+                              <a href="https://www.instagram.com/praneet4055/" target="_blank" class="social-btn glass" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                              </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card card">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="Collaboration Idea">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Hi Praneet, I'd love to connect with you regarding..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo"><span>Praneet</span>.dev</a>
+                <p>Aspiring Software Developer | Seeking opportunities to build and learn.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact-info">
+                <h4>Stay In Touch</h4>
+                <p>Email: <a href="mailto:praneet4055@gmail.com">praneet4055@gmail.com</a></p>
+                <div class="footer-socials">
+                  <a href="https://github.com/Praneet55" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="https://www.linkedin.com/in/praneet-singh-570902375" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="https://www.instagram.com/praneet4055/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="mailto:praneet4055@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Praneet Singh. All rights reserved. Designed with passion.</p>
+        </div>
+    </footer>
+
+    <!-- Toast message container -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fa-solid fa-circle-check toast-icon"></i>
+            <div class="toast-message">
+                <span class="toast-title">Success</span>
+                <span class="toast-body">Message sent successfully!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
